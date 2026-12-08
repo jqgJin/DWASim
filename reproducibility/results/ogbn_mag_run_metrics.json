@@ -1,0 +1,282 @@
+{
+  "benchmark": "ogbn-mag",
+  "manuscript_table": 8,
+  "primary_fit_seed": 4732924,
+  "metric_scale": "proportion",
+  "aggregation": "The first eight comparisons use the primary run. The last three comparisons are arithmetic means across fitting seeds 4732924, 4732925 and 4732926 on the same split within each budget.",
+  "runs": [
+    {
+      "method": "DWASim-PAP",
+      "references_per_venue": 12,
+      "fit_seed": 4732924,
+      "accuracy": 0.03278571258256038,
+      "macro_f1": 0.033631311590496725,
+      "ndcg10": 0.03146980635979766
+    },
+    {
+      "method": "DWASim-PRP",
+      "references_per_venue": 12,
+      "fit_seed": 4732924,
+      "accuracy": 0.07115095734280741,
+      "macro_f1": 0.05629604390286364,
+      "ndcg10": 0.048940165790545415
+    },
+    {
+      "method": "DWASim-EqP",
+      "references_per_venue": 12,
+      "fit_seed": 4732924,
+      "accuracy": 0.07999713870144734,
+      "macro_f1": 0.0699806974009027,
+      "ndcg10": 0.0531563294960839
+    },
+    {
+      "method": "DWASim-FitP",
+      "references_per_venue": 12,
+      "fit_seed": 4732924,
+      "accuracy": 0.07875724266196142,
+      "macro_f1": 0.07079710410656465,
+      "ndcg10": 0.05299147715035415
+    },
+    {
+      "method": "Cosine-FitP",
+      "references_per_venue": 12,
+      "fit_seed": 4732924,
+      "accuracy": 0.07775578816853049,
+      "macro_f1": 0.06943350474608699,
+      "ndcg10": 0.05259616562644613
+    },
+    {
+      "method": "Bray–Curtis-EqP",
+      "references_per_venue": 12,
+      "fit_seed": 4732924,
+      "accuracy": 0.08290612556331815,
+      "macro_f1": 0.0715234795320468,
+      "ndcg10": 0.05442215439703617
+    },
+    {
+      "method": "Jaccard-EqP",
+      "references_per_venue": 12,
+      "fit_seed": 4732924,
+      "accuracy": 0.08323994372779513,
+      "macro_f1": 0.07146007379962553,
+      "ndcg10": 0.05456335613047321
+    },
+    {
+      "method": "DWASim-EqPC",
+      "references_per_venue": 12,
+      "fit_seed": 4732924,
+      "accuracy": 0.08200004768830921,
+      "macro_f1": 0.07186120004547764,
+      "ndcg10": 0.05389921098232495
+    },
+    {
+      "method": "Gradient-fitted mixture",
+      "references_per_venue": 12,
+      "fit_seed": 4732924,
+      "accuracy": 0.07699277522115454,
+      "macro_f1": 0.06957658587841258,
+      "ndcg10": 0.05242694079415176
+    },
+    {
+      "method": "Structural MLP",
+      "references_per_venue": 12,
+      "fit_seed": 4732924,
+      "accuracy": 0.005555688023081142,
+      "macro_f1": 0.003704531905011036,
+      "ndcg10": 0.0043163094334654215
+    },
+    {
+      "method": "Sampled HAN",
+      "references_per_venue": 12,
+      "fit_seed": 4732924,
+      "accuracy": 0.020219843105462695,
+      "macro_f1": 0.015651456622838393,
+      "ndcg10": 0.012714824869075287
+    },
+    {
+      "method": "Gradient-fitted mixture",
+      "references_per_venue": 12,
+      "fit_seed": 4732925,
+      "accuracy": 0.07694508691194353,
+      "macro_f1": 0.0695547955790982,
+      "ndcg10": 0.05242364549514529
+    },
+    {
+      "method": "Structural MLP",
+      "references_per_venue": 12,
+      "fit_seed": 4732925,
+      "accuracy": 0.0051503373947876675,
+      "macro_f1": 0.003714694681225232,
+      "ndcg10": 0.004041911415175022
+    },
+    {
+      "method": "Sampled HAN",
+      "references_per_venue": 12,
+      "fit_seed": 4732925,
+      "accuracy": 0.021221297598893633,
+      "macro_f1": 0.015511252638261374,
+      "ndcg10": 0.012974142045482152
+    },
+    {
+      "method": "Gradient-fitted mixture",
+      "references_per_venue": 12,
+      "fit_seed": 4732926,
+      "accuracy": 0.07711199599418203,
+      "macro_f1": 0.06973647144421906,
+      "ndcg10": 0.05249735409536382
+    },
+    {
+      "method": "Structural MLP",
+      "references_per_venue": 12,
+      "fit_seed": 4732926,
+      "accuracy": 0.006032571115191111,
+      "macro_f1": 0.004374136050962715,
+      "ndcg10": 0.004240703489506902
+    },
+    {
+      "method": "Sampled HAN",
+      "references_per_venue": 12,
+      "fit_seed": 4732926,
+      "accuracy": 0.020982856052838648,
+      "macro_f1": 0.016338207295066444,
+      "ndcg10": 0.012644859658054439
+    },
+    {
+      "method": "DWASim-PAP",
+      "references_per_venue": 24,
+      "fit_seed": 4732924,
+      "accuracy": 0.056224516559765375,
+      "macro_f1": 0.06738744740843741,
+      "ndcg10": 0.04007980277457506
+    },
+    {
+      "method": "DWASim-PRP",
+      "references_per_venue": 24,
+      "fit_seed": 4732924,
+      "accuracy": 0.09554352750423234,
+      "macro_f1": 0.07684665224720905,
+      "ndcg10": 0.06037804785099782
+    },
+    {
+      "method": "DWASim-EqP",
+      "references_per_venue": 24,
+      "fit_seed": 4732924,
+      "accuracy": 0.10624955292210114,
+      "macro_f1": 0.09590255536198831,
+      "ndcg10": 0.06579289596356863
+    },
+    {
+      "method": "DWASim-FitP",
+      "references_per_venue": 24,
+      "fit_seed": 4732924,
+      "accuracy": 0.10412742316221178,
+      "macro_f1": 0.09568591049483896,
+      "ndcg10": 0.0651647119021952
+    },
+    {
+      "method": "Cosine-FitP",
+      "references_per_venue": 24,
+      "fit_seed": 4732924,
+      "accuracy": 0.10455661794511076,
+      "macro_f1": 0.09622963621037534,
+      "ndcg10": 0.06520328440303041
+    },
+    {
+      "method": "Bray–Curtis-EqP",
+      "references_per_venue": 24,
+      "fit_seed": 4732924,
+      "accuracy": 0.10670259185960562,
+      "macro_f1": 0.09582478487810088,
+      "ndcg10": 0.06607169635511084
+    },
+    {
+      "method": "Jaccard-EqP",
+      "references_per_venue": 24,
+      "fit_seed": 4732924,
+      "accuracy": 0.10837168268199052,
+      "macro_f1": 0.09602581367853752,
+      "ndcg10": 0.06642395393479078
+    },
+    {
+      "method": "DWASim-EqPC",
+      "references_per_venue": 24,
+      "fit_seed": 4732924,
+      "accuracy": 0.10725100741553208,
+      "macro_f1": 0.09589943536111387,
+      "ndcg10": 0.0661061874546478
+    },
+    {
+      "method": "Gradient-fitted mixture",
+      "references_per_venue": 24,
+      "fit_seed": 4732924,
+      "accuracy": 0.09990700779703855,
+      "macro_f1": 0.09578007707653889,
+      "ndcg10": 0.06386840283123656
+    },
+    {
+      "method": "Structural MLP",
+      "references_per_venue": 24,
+      "fit_seed": 4732924,
+      "accuracy": 0.00667636328953957,
+      "macro_f1": 0.004395384341232194,
+      "ndcg10": 0.0047919118318920755
+    },
+    {
+      "method": "Sampled HAN",
+      "references_per_venue": 24,
+      "fit_seed": 4732924,
+      "accuracy": 0.035146283888504735,
+      "macro_f1": 0.024339639769292293,
+      "ndcg10": 0.021243168591083467
+    },
+    {
+      "method": "Gradient-fitted mixture",
+      "references_per_venue": 24,
+      "fit_seed": 4732925,
+      "accuracy": 0.09995469610624955,
+      "macro_f1": 0.09578397826935064,
+      "ndcg10": 0.06386009666230606
+    },
+    {
+      "method": "Structural MLP",
+      "references_per_venue": 24,
+      "fit_seed": 4732925,
+      "accuracy": 0.007081713917833043,
+      "macro_f1": 0.005041620165286674,
+      "ndcg10": 0.00496955809604328
+    },
+    {
+      "method": "Sampled HAN",
+      "references_per_venue": 24,
+      "fit_seed": 4732925,
+      "accuracy": 0.03378716707599132,
+      "macro_f1": 0.02471972359327862,
+      "ndcg10": 0.018710307040841402
+    },
+    {
+      "method": "Gradient-fitted mixture",
+      "references_per_venue": 24,
+      "fit_seed": 4732926,
+      "accuracy": 0.10071770905362551,
+      "macro_f1": 0.09579180838510912,
+      "ndcg10": 0.06404228225894396
+    },
+    {
+      "method": "Structural MLP",
+      "references_per_venue": 24,
+      "fit_seed": 4732926,
+      "accuracy": 0.00681942821717256,
+      "macro_f1": 0.004673512715495621,
+      "ndcg10": 0.004944024934447876
+    },
+    {
+      "method": "Sampled HAN",
+      "references_per_venue": 24,
+      "fit_seed": 4732926,
+      "accuracy": 0.03476477741481676,
+      "macro_f1": 0.021845282834223885,
+      "ndcg10": 0.02152563988650735
+    }
+  ]
+}
+
