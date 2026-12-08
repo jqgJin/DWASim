@@ -1,0 +1,5 @@
+# Python 3.7.16. Install the desired CUDA/CPU torch wheel first.
+numpy==1.21.6
+scipy==1.7.3
+scikit-learn==1.0.2
+torch==1.13.1

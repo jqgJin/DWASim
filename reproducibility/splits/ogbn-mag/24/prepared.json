@@ -1,0 +1,72 @@
+{
+  "dataset": "mag",
+  "seed": 4732924,
+  "paths": [
+    "PAP",
+    "PRP (shared cited reference)"
+  ],
+  "source_hashes": {
+    "raw/num-node-dict.csv.gz": "3fa66146608b4ce46c67004da2354844f359f0ca1a8e950f123fecd80eb5b089",
+    "raw/node-label/paper/node-label.csv.gz": "739b5027dfb9940c4c8c31175eb16b304652a79c0964573d0d26c51feb50f031",
+    "split/time/paper/train.csv.gz": "7a272bf0891f54b098aef9845359877ea201910f871a85f54fe165131f6b8a56",
+    "split/time/paper/valid.csv.gz": "f11c8b8415446a7b3f120973c6b6d6e230a56b2d33e4920fb013f312208bb3ac",
+    "split/time/paper/test.csv.gz": "12e29c6ebee8bd43f1157da47d4516609b39c8ae2bb2b8a1a3567b7b91876f1b",
+    "raw/relations/author___writes___paper/edge.csv.gz": "c29f6dd80d7f039e40e2bc2d7b7281cdc8f09585e5b166c14a97e6f9b2d3a6d0",
+    "raw/relations/paper___cites___paper/edge.csv.gz": "5875efe73c4bf68d7499b5186008f335d9dce29b39b41fa4658f1864122f6307"
+  },
+  "split_sizes": {
+    "train": 8376,
+    "valid": 2048,
+    "test": 41939
+  },
+  "original_split_sizes": [
+    629571,
+    64879,
+    41939
+  ],
+  "stats": [
+    {
+      "shape": [
+        736389,
+        1134649
+      ],
+      "incidences": 7145660,
+      "profile_nonzeros": {
+        "train": 480145,
+        "valid": 193021,
+        "test": 4693939
+      }
+    },
+    {
+      "shape": [
+        736389,
+        736389
+      ],
+      "incidences": 5416271,
+      "profile_nonzeros": {
+        "train": 1757539,
+        "valid": 1197622,
+        "test": 26436647
+      }
+    }
+  ],
+  "settings": {
+    "per_class": 24,
+    "val_n": 2048,
+    "test_n": null,
+    "block": 64
+  },
+  "parent_hash": "3fe761a9398a6440fa511ef3609add6fba7514f1fef79f37b786c7fbe3250bb6",
+  "ids_hash": {
+    "train": "089ee15183f606819773dc629569f4cccb5f30eaf304006abafae38ef8e9e62a",
+    "valid": "e3ba0769bb533f4c9dfe58c0ff8717309d85a10b4128dbbebcb40e38746e1236",
+    "test": "d9f38616dbae58097ab0e7121f4e3937caf181acbb990ae87e61e30f484fcde1"
+  },
+  "cache_bytes": 10526219712,
+  "prepare_s_excluding_load": 1830.155740454793,
+  "total_seconds": 1920.2697712555528,
+  "resources": {
+    "peak_process_rss_bytes": 11301093376,
+    "peak_cuda_allocated_bytes": null
+  }
+}
